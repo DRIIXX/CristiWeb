@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create-Craft</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@splidejs/splide@3.6.11/dist/css/splide.min.css">
+    <link rel="icon" type="image/png" href="imagini/logo2.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header id="main-header">
+        <div class="header">
+            <img src="imagini/logo1.png" width="25px" height="25px" alt="" id="logo">
+        </div>
+        <div class="link">
+            <a href="home.html">Acasă</a>
+            <a href="#Despre">Despre</a>
+            <a href="#Contact">Contact</a>
+            <button class="cta-button"> 054666431 </button>
+        </div>
+    </header>
+
+    <main >
+        <div class="hero-section" >
+            <div class="hero-content">
+                <h1>Creativitate fără limite. <br> Detalii care contează.</h1>
+                <p>Transformăm ideile în realitate prin design și imprimare de calitate</p>
+                <button onclick="location.href='#formular'" class="button primary-button">Formular</button>
+            </div>
+            <div class="hero-image">
+                <img src="imagini/imprimare.png" id="photo1">
+            </div>
+        </div>
+        
+        <div class="wave-divider">
+            <svg data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" preserveAspectRatio="none">
+                <path d="M321.39,56.44c58-10.79,114.16-30.13,172-41.86,82.39-16.72,168.19-17.73,250.45-.39C823.78,31,906.67,72,985.66,92.83c70.05,18.48,146.53,26.09,214.34,3V0H0V27.35A600.21,600.21,0,0,0,321.39,56.44Z" class="shape-fill"></path>
+            </svg>
+        </div>
+        
+        <div class="title-section-servicii" id="Despre">
+            <h3>Create-Craft este locul unde ideile prind viață. Oferim servicii de personalizare și multiplicare a documentelor, creând produse unice pentru afaceri și evenimente speciale. Calitatea și atenția la detalii sunt prioritățile noastre!</h3>
+        </div>
+        
+        <div class="services-grid">
+            <div class="service-card">
+                <div class="card-icon">
+                    <i class="fas fa-print"></i>
+                </div>
+                <h4>Servicii Oferite</h4>
+                <ul>
+                    <li>Multiplicare și printare documente</li>
+                    <li>Creare și personalizare cărți de vizită</li>
+                    <li>Design și producție ghiduri și pliante</li>
+                    <li>Design și producerea invitațiilor, felicitărilor</li>
+                    <li>Multiplicarea pozelor</li>
+                </ul>
+            </div>
+            
+            <div class="service-card">
+                <div class="card-icon">
+                    <i class="fas fa-star"></i>
+                </div>
+                <h4>De ce să ne alegi?</h4>
+                <ul>
+                    <li>Creativitate și inovație</li>
+                    <li>Profesionalism și experiență</li>
+                    <li>Produse de calitate superioară</li>
+                    <li>Atenție la detalii</li>
+                    <li>Livrare rapidă</li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="galerie-foto">
+            <h3>Galerie-foto</h3>
+        </div>
+        
+        <section class="slider-section">
+            <div id="image-slider" class="splide">
+                <div class="splide__track">
+                    <ul class="splide__list">
+                        <li class="splide__slide">
+                            <div class="slide-card">
+                                <img src="imagini/logo1.png" alt="Slide 1">
+                                <div class="slide-overlay">
+                                    <h4>Proiect personalizat</h4>
+                                    <p>Design creativ și execuție impecabilă</p>
+                                </div>
+                            </div>
+                        </li>
+                        <li class="splide__slide">
+                            <div class="slide-card">
+                                <img src="imagini/logo1.png" alt="Slide 2">
+                                <div class="slide-overlay">
+                                    <h4>Materiale premium</h4>
+                                    <p>Calitate superioară pentru rezultate excelente</p>
+                                </div>
+                            </div>
+                        </li>
+                        <li class="splide__slide">
+                            <div class="slide-card">
+                                <img src="imagini/logo1.png" alt="Slide 3">
+                                <div class="slide-overlay">
+                                    <h4>Produse diverse</h4>
+                                    <p>De la cărți de vizită la materiale promoționale</p>
+                                </div>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+        
+        <div class="formular-title" id="formular">
+            <h3>Lăsați o cerere pentru o consultație </h3>
+            <p>Vă contactăm în cel mai scurt timp</p>
+        </div>
+        
+        <div class="formular-container">
+            <div class="formular">
+                <form action="https://formspree.io/f/mblypqwj"
+                    method="POST">
+                    <label for="nume">Nume:</label>
+                    <input type="text" id="nume" name="nume" required >
+                    
+                    <label for="companie">Compania:</label>
+                    <input type="text" id="companie" name="companie">
+                    
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" required>
+                    
+                    <label for="telefon">Număr de telefon:</label>
+                    <input type="tel" id="telefon" name="telefon">
+                    
+                    <label for="descriere">Descrierea cererii:</label>
+                    <textarea id="descriere" name="descriere"></textarea>
+                    
+                    <button class="button primary-button">Trimite</button>
+                </form>
+            </div>
+        </div>
+    </main>
+
+    <footer class="site-footer" id="Contact">
+        <div class="footer-content">
+            <div class="footer-column">
+                <div class="footer-logo">
+                    <img src="imagini/logo1.png" alt="Logo companie">
+                    <h3>Create-Craft</h3>
+                </div>
+                <p>Creativitate și precizie în fiecare detaliu</p>
+                <p>&copy; 2025 Criss. Toate drepturile rezervate.</p>
+            </div>
+        
+            <div class="footer-column">
+                <h4>Contact</h4>
+                <p><i class="fas fa-phone"></i> 054666431</p>
+                <p><i class="fas fa-envelope"></i> contact@create-craft.ro</p>
+                <p><i class="fas fa-map-marker-alt"></i> București, România</p>
+            </div>
+            
+            <div class="footer-column">
+                <h4>Link-uri rapide</h4>
+                <a href="home.html">Acasă</a>
+                <a href="#Despre">Despre</a>
+                <a href="#Contact">Contact</a>
+                <a href="#formular">Formular</a>
+            </div>
+        
+            <div class="footer-social">
+                <h4>Urmărește-ne</h4>
+                <div class="social-icons">
+                    <a href="#" class="social-btn facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" class="social-btn instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="social-btn tiktok"><i class="fab fa-tiktok"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+    
+    <script src="https://cdn.jsdelivr.net/npm/@splidejs/splide@3.6.11/dist/js/splide.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
